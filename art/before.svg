@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="A graduation cap drawn in one line">
+<title>A graduation cap drawn in one line</title>
+<style>
+path{fill:none;stroke:#ff4a1c;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.45,.05,.35,1) 0s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){path{animation:none;stroke-dashoffset:0}}
+</style>
+<path pathLength="1" d="M24 -6C24 30 24 66 24 102C24 120.8 39.2 136 58 136C86.7 136 115.3 136 144 136C333.8 136 523.5 136 713.3 136C749.1 136 795 151.3 795 117.4C795 107.1 795 96.8 795 86.6C782.1 81.1 769.2 75.5 756.3 70C783.1 58.5 809.9 47.1 836.6 35.6C863.4 47.1 890.2 58.5 917 70C890.2 81.5 863.4 93 836.6 104.4C822.8 98.5 808.9 92.5 795 86.6C795 95.9 795 105.2 795 114.5C797.3 130.8 818.3 131.7 836.6 131.7C855 131.7 875.9 130.8 878.2 114.5C878.2 105.2 878.2 95.9 878.2 86.6C891.1 81.1 904.1 75.5 917 70C917.3 81.1 917.3 92.2 919.8 103C922.3 113.9 927.7 124.2 937 130.3C943.9 134.6 952 136 960 136C960.2 136 960.5 136 960.7 136C1025.3 136 1089.9 136 1154.4 136C1166.3 136 1176 145.7 1176 157.6C1176 157.7 1176 157.9 1176 158"/>
+</svg>

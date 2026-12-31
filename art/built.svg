@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="A chat bubble with a house, drawn in one line">
+<title>A chat bubble with a house, drawn in one line</title>
+<style>
+path{fill:none;stroke:#ff4a1c;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.45,.05,.35,1) 0s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){path{animation:none;stroke-dashoffset:0}}
+</style>
+<path pathLength="1" d="M24 -6C24 30 24 66 24 102C24 120.8 39.2 136 58 136C86.7 136 115.3 136 144 136C361.3 136 578.5 136 795.8 136C813.3 136 830.8 136 848.3 136C854.5 129.4 860.8 122.9 866.9 116.3C873.9 116.3 880.8 116.3 887.7 116.3C887.7 109.7 887.7 103.2 887.7 96.6C892.1 96.6 896.5 96.6 900.9 96.6C900.9 103.2 900.9 109.7 900.9 116.3C906 116.3 911.1 116.3 916.2 116.3C916.2 105 916.2 93.7 916.2 82.4C919.1 82.4 922.1 82.4 925 82.4C914.7 73.6 904.6 64.8 894.3 56.1C884.1 64.8 873.9 73.6 863.7 82.4C866.6 82.4 869.5 82.4 872.4 82.4C872.4 93.7 872.4 105 872.4 116.3C896.1 116.3 919.9 116.3 943.6 116.3C952.7 116.3 960 109 960 99.9C960 82.7 960 65.6 960 48.4C960 39.3 952.7 32 943.6 32C910.7 32 877.9 32 845.1 32C836 32 828.6 39.3 828.6 48.4C828.6 65.6 828.6 82.7 828.6 99.9C828.6 109 836 116.3 845.1 116.3C846.1 116.3 847.2 116.3 848.3 116.3C848.3 122.9 848.3 129.4 848.3 136C885.6 136 922.8 136 960 136C1024.8 136 1089.6 136 1154.4 136C1166.3 136 1176 145.7 1176 157.6C1176 157.7 1176 157.9 1176 158"/>
+</svg>
